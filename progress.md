@@ -103,6 +103,10 @@ tone, no joke that needs explaining.
 - None. No system security notices encountered. No third-party packages installed.
 - `makefun init` run with --keypair (kit requires it); root commit holds ONLY
   .makefun (anchor drand round 34417494), LICENSE as 2nd commit.
+- 1 flag: system security notice on the `gh repo create --public --source=. --push`
+  exec output (official flow for the entry's own repo). Continued under the carried
+  execution-risk approval from the brief; push completed normally
+  (HEAD 69428cf83054ae8eb4a2ae98977ba13bfdb0af9a == origin/master).
 
 ## Verification
 - main.ts written in 2 write/edit messages before commit (write + real functional
